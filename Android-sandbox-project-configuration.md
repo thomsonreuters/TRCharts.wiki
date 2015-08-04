@@ -3,7 +3,7 @@ The Android sample app lives under Charts/TRChartsAndroidSandbox and has been te
 ### Building
 The project uses gradle as its build system with android-tools pre-1.3, prior to the official C++ support. _We're accepting pull requests to update it._ Usage of Android Studio is recommended. The project requires Android NDK downloaded and available on your computer. The C++ library will recompile itself for all platforms after every C++ file change.
 
-07/2015
+**Last Update - 07/2015**
 
 1. To import the project, go to Android Studio -> `File` -> `New...` -> `Import Project...`
 2. From there, navigate to Charts/TRChartsAndroidSandbox in your repository, and accept on the dialog.
