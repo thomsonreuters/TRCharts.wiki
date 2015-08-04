@@ -4,4 +4,6 @@ The TRCharts library provides interactive OpenGL charts for Android and iOS appl
 
 One of the project goals is that library development and use feels idiomatic to C++, Java, and Objective-C developers.
 
-While the low level library is provided in the repository, high-level bindings are left to the programmer's needs. (_We're currently accepting PR for platform library wrappers_). A sandbox sample project is provided for Android and iOS with a basic example already configured. To build the sandbox samples please refer to the wiki pages listed on the side.
+While the low level library is provided in the repository, high-level bindings are left to the programmer's needs. A sandbox sample project is provided for Android and iOS with a basic example already configured. To build the sandbox samples please refer to the wiki pages listed on the side for [iOS](https://github.com/thomsonreuters/TRCharts/wiki/iOS-sandbox-project-configuration) and [Android](https://github.com/thomsonreuters/TRCharts/wiki/Android-sandbox-project-configuration).
+
+If you want to collaborate and expand on the library, start by looking at the suggestions in the [How can I collaborate](https://github.com/thomsonreuters/TRCharts/wiki/How-can-I-collaborate) wiki page.
